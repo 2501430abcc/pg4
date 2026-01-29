@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>家計簿管理</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+  <body>
+    <div class="container">
+      <h1>🍓 家計簿ノート</h1>
+
+      <div class="summary">
+        <div class="card income">
+          <p>💙 収入</p>
+          <span id="totalIncome">0</span>
+        </div>
+        <div class="card expense">
+          <p>💗 支出</p>
+          <span id="totalExpense">0</span>
+        </div>
+        <div class="card balance">
+          <p>🌼 残高</p>
+          <span id="balance">0</span>
+        </div>
+      </div>
+
+      <div class="form">
+        <select id="type">
+          <option value="income">💰 収入</option>
+          <option value="expense">🛒 支出</option>
+        </select>
+        <input type="text" id="desc" placeholder="✏️ メモを入力">
+        <input type="number" id="amount" placeholder="💴 金額">
+        <button id="addBtn">➕ 記録する</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>種類</th>
+            <th>内容</th>
+            <th>金額</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="recordList"></tbody>
+      </table>
+    </div>
+
+  <div class="toast" id="toast">🎉 記録しました！</div>
+
+    <script src="js/script.js"></script>
+    
+  </body>
+</html>
